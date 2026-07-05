@@ -195,7 +195,7 @@
 
   /* ---------- Typing animation ---------- */
   const typed = $("#typed");
-  const phrases = ["Web & App Developer", "Social Media Editor", "Youtube Program Editor", "IoT & AI Enthusiast"];
+  const phrases = ["Web & App Developer", "Social Media Editor", "Youtube Program Editor", "Multimedia Design", "IoT & AI Enthusiast"];
   if (typed) {
     let pi = 0, ci = 0, deleting = false;
     const type = () => {
